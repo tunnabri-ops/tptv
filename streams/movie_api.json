@@ -12,8 +12,8 @@
         "backdrop": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
         "date": "2026-11-24",
         "year": "2026",
-        "rating": 5.7,
-        "votes": 85,
+        "rating": 5.8,
+        "votes": 91,
         "popularity": 221.1438,
         "genreIds": [
           10765,
@@ -54,7 +54,7 @@
         "date": "2026-10-13",
         "year": "2026",
         "rating": 6.4,
-        "votes": 369,
+        "votes": 391,
         "popularity": 188.2387,
         "genreIds": [
           28,
@@ -74,7 +74,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.7,
-        "votes": 452,
+        "votes": 469,
         "popularity": 320.5598,
         "genreIds": [
           878,
@@ -83,48 +83,6 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1300968?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1368337,
-        "type": "movie",
-        "title": "The Odyssey",
-        "originalTitle": "The Odyssey",
-        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "backdrop": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-        "date": "2026-07-15",
-        "year": "2026",
-        "rating": 8,
-        "votes": 5632,
-        "popularity": 295.9258,
-        "genreIds": [
-          12,
-          28,
-          14
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1400940,
-        "type": "movie",
-        "title": "Clayface",
-        "originalTitle": "Clayface",
-        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-        "backdrop": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
-        "date": "2026-10-19",
-        "year": "2026",
-        "rating": 7.4,
-        "votes": 492,
-        "popularity": 43.6577,
-        "genreIds": [
-          27,
-          53,
-          878
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1400940?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 969681,
@@ -137,7 +95,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.5,
-        "votes": 7199,
+        "votes": 7216,
         "popularity": 282.8557,
         "genreIds": [
           878,
@@ -158,7 +116,7 @@
         "date": "2026-11-25",
         "year": "2026",
         "rating": 6.5,
-        "votes": 53,
+        "votes": 62,
         "popularity": 94.2378,
         "genreIds": [
           16,
@@ -167,6 +125,48 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1538497?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1368337,
+        "type": "movie",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+        "date": "2026-07-15",
+        "year": "2026",
+        "rating": 8,
+        "votes": 5650,
+        "popularity": 295.9258,
+        "genreIds": [
+          12,
+          28,
+          14
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1400940,
+        "type": "movie",
+        "title": "Clayface",
+        "originalTitle": "Clayface",
+        "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self\u2026 but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+        "poster": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+        "backdrop": "/f1TVhqJJdxMvUsUDuKHS0ekgYkk.jpg",
+        "date": "2026-10-19",
+        "year": "2026",
+        "rating": 7.4,
+        "votes": 501,
+        "popularity": 43.6577,
+        "genreIds": [
+          27,
+          53,
+          878
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1400940?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "trending": [
@@ -181,7 +181,7 @@
         "date": "2026-10-13",
         "year": "2026",
         "rating": 6.4,
-        "votes": 368,
+        "votes": 389,
         "popularity": 188.2387,
         "genreIds": [
           28,
@@ -189,6 +189,26 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1153576?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 171802,
+        "type": "tv",
+        "title": "Blade Runner 2099",
+        "originalTitle": "Blade Runner 2099",
+        "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
+        "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
+        "backdrop": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
+        "date": "2026-11-24",
+        "year": "2026",
+        "rating": 5.8,
+        "votes": 91,
+        "popularity": 221.1438,
+        "genreIds": [
+          10765,
+          18
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/tv/171802?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1400940,
@@ -201,7 +221,7 @@
         "date": "2026-10-19",
         "year": "2026",
         "rating": 7.4,
-        "votes": 489,
+        "votes": 501,
         "popularity": 43.6577,
         "genreIds": [
           27,
@@ -212,24 +232,25 @@
         "iframe": "https://peachify.top/embed/movie/1400940?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 171802,
-        "type": "tv",
-        "title": "Blade Runner 2099",
-        "originalTitle": "Blade Runner 2099",
-        "overview": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
-        "poster": "/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
-        "backdrop": "/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg",
-        "date": "2026-11-24",
+        "id": 1300968,
+        "type": "movie",
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "originalTitle": "The Hunger Games: Sunrise on the Reaping",
+        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+        "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+        "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+        "date": "2026-11-18",
         "year": "2026",
-        "rating": 5.7,
-        "votes": 85,
-        "popularity": 221.1438,
+        "rating": 7.7,
+        "votes": 469,
+        "popularity": 320.5598,
         "genreIds": [
-          10765,
-          18
+          878,
+          28,
+          12
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/tv/171802?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1300968?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1003596,
@@ -263,55 +284,13 @@
         "date": "2026-11-27",
         "year": "2026",
         "rating": 6.7,
-        "votes": 46,
+        "votes": 57,
         "popularity": 84.5643,
         "genreIds": [
           18
         ],
         "lang": "fr",
         "iframe": "https://peachify.top/embed/movie/1480665?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1300968,
-        "type": "movie",
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "originalTitle": "The Hunger Games: Sunrise on the Reaping",
-        "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-        "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-        "backdrop": "/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-        "date": "2026-11-18",
-        "year": "2026",
-        "rating": 7.7,
-        "votes": 451,
-        "popularity": 320.5598,
-        "genreIds": [
-          878,
-          28,
-          12
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1300968?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1368337,
-        "type": "movie",
-        "title": "The Odyssey",
-        "originalTitle": "The Odyssey",
-        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-        "backdrop": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-        "date": "2026-07-15",
-        "year": "2026",
-        "rating": 8,
-        "votes": 5630,
-        "popularity": 295.9258,
-        "genreIds": [
-          12,
-          28,
-          14
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 969681,
@@ -324,7 +303,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.5,
-        "votes": 7198,
+        "votes": 7215,
         "popularity": 282.8557,
         "genreIds": [
           878,
@@ -333,6 +312,48 @@
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/969681?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1368337,
+        "type": "movie",
+        "title": "The Odyssey",
+        "originalTitle": "The Odyssey",
+        "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+        "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+        "backdrop": "/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+        "date": "2026-07-15",
+        "year": "2026",
+        "rating": 8,
+        "votes": 5650,
+        "popularity": 295.9258,
+        "genreIds": [
+          12,
+          28,
+          14
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1368337?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 1538497,
+        "type": "movie",
+        "title": "Hexed",
+        "originalTitle": "Hexed",
+        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+        "poster": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+        "backdrop": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+        "date": "2026-11-25",
+        "year": "2026",
+        "rating": 6.5,
+        "votes": 62,
+        "popularity": 94.2378,
+        "genreIds": [
+          16,
+          14,
+          10751
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1538497?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 84773,
@@ -345,7 +366,7 @@
         "date": "2022-09-01",
         "year": "2022",
         "rating": 7.2,
-        "votes": 4166,
+        "votes": 4172,
         "popularity": 1104.1224,
         "genreIds": [
           10759,
@@ -355,17 +376,36 @@
         "iframe": "https://peachify.top/embed/tv/84773?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
+        "id": 1765072,
+        "type": "movie",
+        "title": "You Can See Everything",
+        "originalTitle": "You Can See Everything",
+        "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+        "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+        "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+        "date": "2026-10-16",
+        "year": "2026",
+        "rating": 8.5,
+        "votes": 295,
+        "popularity": 124.4499,
+        "genreIds": [
+          99
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1765072?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
         "id": 1458300,
         "type": "movie",
         "title": "The Mosquito Bowl",
         "originalTitle": "The Mosquito Bowl",
         "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
         "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "backdrop": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+        "backdrop": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "date": "2026-10-29",
         "year": "2026",
         "rating": 7.5,
-        "votes": 104,
+        "votes": 115,
         "popularity": 106.7728,
         "genreIds": [
           10752,
@@ -384,35 +424,14 @@
         "backdrop": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
         "date": "2026-11-24",
         "year": "2026",
-        "rating": 7.7,
-        "votes": 80,
+        "rating": 7.9,
+        "votes": 90,
         "popularity": 87.519,
         "genreIds": [
           18
         ],
         "lang": "en",
         "iframe": "https://peachify.top/embed/movie/1280115?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1538497,
-        "type": "movie",
-        "title": "Hexed",
-        "originalTitle": "Hexed",
-        "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-        "poster": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-        "backdrop": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-        "date": "2026-11-25",
-        "year": "2026",
-        "rating": 6.5,
-        "votes": 53,
-        "popularity": 94.2378,
-        "genreIds": [
-          16,
-          14,
-          10751
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1538497?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 1170608,
@@ -435,6 +454,27 @@
         "iframe": "https://peachify.top/embed/movie/1170608?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
+        "id": 1423191,
+        "type": "movie",
+        "title": "Resident Evil",
+        "originalTitle": "Resident Evil",
+        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
+        "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+        "backdrop": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+        "date": "2026-09-16",
+        "year": "2026",
+        "rating": 7.5,
+        "votes": 2670,
+        "popularity": 173.3508,
+        "genreIds": [
+          27,
+          878,
+          12
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/movie/1423191?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
         "id": 326247,
         "type": "tv",
         "title": "Fool Night",
@@ -444,8 +484,8 @@
         "backdrop": "/rumSTVTcuZj0khFXxXgwXouIMgg.jpg",
         "date": "2026-11-26",
         "year": "2026",
-        "rating": 9,
-        "votes": 11,
+        "rating": 8.7,
+        "votes": 13,
         "popularity": 54.2029,
         "genreIds": [
           16,
@@ -457,64 +497,45 @@
         "iframe": "https://peachify.top/embed/tv/326247?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1506401,
+        "id": 1281331,
         "type": "movie",
-        "title": "The Child",
-        "originalTitle": "El ni\u00f1o",
-        "overview": "After a gas explosion at a Basque school in the 1980s, a mother tries to rebuild her life while a grandfather lives in denial.",
-        "poster": "/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-        "backdrop": "/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-        "date": "2026-11-13",
+        "title": "The Social Reckoning",
+        "originalTitle": "The Social Reckoning",
+        "overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets.",
+        "poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+        "backdrop": "/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
+        "date": "2026-10-07",
         "year": "2026",
-        "rating": 8,
-        "votes": 5,
-        "popularity": 32.0913,
-        "genreIds": [
-          18
-        ],
-        "lang": "es",
-        "iframe": "https://peachify.top/embed/movie/1506401?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 274660,
-        "type": "tv",
-        "title": "The Melody of Love",
-        "originalTitle": "\u53e4\u4e50\u98ce\u534e\u5f55",
-        "overview": "Yue Yangyang, a legendary musician in hiding, and Shao Yi, an undercover music spirit, find themselves unlikely allies on a quest to gather sacred music spirits. As they navigate rivalries and uncover secrets, their journey unveils the legendary melodies of the divine score.",
-        "poster": "/1JBzT0e6BJ4DzH4AcvvZelm6bSi.jpg",
-        "backdrop": "/zkRlAzb9nuncbWLHVAVSnqg7aGS.jpg",
-        "date": "2026-11-29",
-        "year": "2026",
-        "rating": 8,
-        "votes": 1,
-        "popularity": 9.305,
+        "rating": 6.9,
+        "votes": 222,
+        "popularity": 70.8467,
         "genreIds": [
           18,
-          10765
-        ],
-        "lang": "zh",
-        "iframe": "https://peachify.top/embed/tv/274660?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 1423191,
-        "type": "movie",
-        "title": "Resident Evil",
-        "originalTitle": "Resident Evil",
-        "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-        "poster": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-        "backdrop": "/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-        "date": "2026-09-16",
-        "year": "2026",
-        "rating": 7.5,
-        "votes": 2651,
-        "popularity": 173.3508,
-        "genreIds": [
-          27,
-          878,
-          12
+          53
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1423191?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/movie/1281331?accent=7c5cff&dub=Hindi&quality=1080"
+      },
+      {
+        "id": 259909,
+        "type": "tv",
+        "title": "Dexter: Resurrection",
+        "originalTitle": "Dexter: Resurrection",
+        "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+        "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+        "backdrop": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+        "date": "2025-07-13",
+        "year": "2025",
+        "rating": 8.5,
+        "votes": 789,
+        "popularity": 100.0657,
+        "genreIds": [
+          80,
+          18,
+          9648
+        ],
+        "lang": "en",
+        "iframe": "https://peachify.top/embed/tv/259909?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
         "id": 293607,
@@ -522,7 +543,7 @@
         "title": "100 Days of Deception",
         "originalTitle": "100\uc77c\uc758 \uac70\uc9d3\ub9d0",
         "overview": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets \u2014 only to fall for her target's son.",
-        "poster": "/cqzAGn1534Para5QYeqr48l6YP2.jpg",
+        "poster": "/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
         "backdrop": "/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg",
         "date": "2026-10-10",
         "year": "2026",
@@ -537,44 +558,24 @@
         "iframe": "https://peachify.top/embed/tv/293607?accent=7c5cff&dub=Hindi&quality=1080"
       },
       {
-        "id": 1765072,
-        "type": "movie",
-        "title": "You Can See Everything",
-        "originalTitle": "You Can See Everything",
-        "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-        "poster": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-        "backdrop": "/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-        "date": "2026-10-16",
-        "year": "2026",
-        "rating": 8.5,
-        "votes": 286,
-        "popularity": 124.4499,
-        "genreIds": [
-          99
-        ],
-        "lang": "en",
-        "iframe": "https://peachify.top/embed/movie/1765072?accent=7c5cff&dub=Hindi&quality=1080"
-      },
-      {
-        "id": 259909,
+        "id": 291507,
         "type": "tv",
-        "title": "Dexter: Resurrection",
-        "originalTitle": "Dexter: Resurrection",
-        "overview": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
-        "poster": "/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
-        "backdrop": "/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-        "date": "2025-07-13",
-        "year": "2025",
-        "rating": 8.5,
-        "votes": 788,
-        "popularity": 100.0657,
+        "title": "The Body",
+        "originalTitle": "The Body",
+        "overview": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+        "poster": "/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+        "backdrop": "/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+        "date": "2026-11-11",
+        "year": "2026",
+        "rating": 8,
+        "votes": 170,
+        "popularity": 108.5867,
         "genreIds": [
-          80,
-          18,
-          9648
+          9648,
+          18
         ],
         "lang": "en",
-        "iframe": "https://peachify.top/embed/tv/259909?accent=7c5cff&dub=Hindi&quality=1080"
+        "iframe": "https://peachify.top/embed/tv/291507?accent=7c5cff&dub=Hindi&quality=1080"
       }
     ],
     "popularMovies": [
@@ -589,7 +590,7 @@
         "date": "2008-04-30",
         "year": "2008",
         "rating": 7.7,
-        "votes": 29323,
+        "votes": 29324,
         "popularity": 566.1931,
         "genreIds": [
           28,
@@ -609,7 +610,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.7,
-        "votes": 450,
+        "votes": 464,
         "popularity": 320.5598,
         "genreIds": [
           878,
@@ -650,7 +651,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 8,
-        "votes": 5629,
+        "votes": 5645,
         "popularity": 295.9258,
         "genreIds": [
           12,
@@ -670,7 +671,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.5,
-        "votes": 7197,
+        "votes": 7211,
         "popularity": 282.8557,
         "genreIds": [
           878,
@@ -710,7 +711,7 @@
         "date": "2026-09-23",
         "year": "2026",
         "rating": 7.9,
-        "votes": 1308,
+        "votes": 1318,
         "popularity": 233.0371,
         "genreIds": [
           12,
@@ -729,7 +730,7 @@
         "date": "2026-10-13",
         "year": "2026",
         "rating": 6.4,
-        "votes": 369,
+        "votes": 378,
         "popularity": 188.2387,
         "genreIds": [
           28,
@@ -748,7 +749,7 @@
         "date": "2026-09-16",
         "year": "2026",
         "rating": 7.5,
-        "votes": 2649,
+        "votes": 2667,
         "popularity": 173.3508,
         "genreIds": [
           27,
@@ -787,7 +788,7 @@
         "date": "2026-10-07",
         "year": "2026",
         "rating": 6.6,
-        "votes": 662,
+        "votes": 681,
         "popularity": 162.2538,
         "genreIds": [
           27
@@ -805,7 +806,7 @@
         "date": "2026-07-15",
         "year": "2026",
         "rating": 6.9,
-        "votes": 803,
+        "votes": 806,
         "popularity": 150.7439,
         "genreIds": [
           878,
@@ -825,7 +826,7 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.5,
-        "votes": 284,
+        "votes": 293,
         "popularity": 124.4499,
         "genreIds": [
           99
@@ -842,8 +843,8 @@
         "backdrop": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "date": "2026-11-20",
         "year": "2026",
-        "rating": 7.1,
-        "votes": 135,
+        "rating": 7.2,
+        "votes": 140,
         "popularity": 116.2051,
         "genreIds": [
           16,
@@ -885,7 +886,7 @@
         "date": "2026-10-28",
         "year": "2026",
         "rating": 7.1,
-        "votes": 51,
+        "votes": 54,
         "popularity": 110.552,
         "genreIds": [
           27,
@@ -904,7 +905,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 6.8,
-        "votes": 168,
+        "votes": 172,
         "popularity": 108.4571,
         "genreIds": [
           10749,
@@ -923,7 +924,7 @@
         "date": "2026-10-29",
         "year": "2026",
         "rating": 7.5,
-        "votes": 103,
+        "votes": 114,
         "popularity": 106.7728,
         "genreIds": [
           10752,
@@ -1006,7 +1007,7 @@
         "date": "2026-07-24",
         "year": "2026",
         "rating": 9,
-        "votes": 1480,
+        "votes": 1481,
         "popularity": 40.6464,
         "genreIds": [
           16,
@@ -1027,7 +1028,7 @@
         "date": "2026-05-01",
         "year": "2026",
         "rating": 8.8,
-        "votes": 2319,
+        "votes": 2321,
         "popularity": 25.3689,
         "genreIds": [
           12,
@@ -1048,7 +1049,7 @@
         "date": "2025-07-18",
         "year": "2025",
         "rating": 8.8,
-        "votes": 2409,
+        "votes": 2411,
         "popularity": 34.4699,
         "genreIds": [
           16,
@@ -1087,7 +1088,7 @@
         "date": "1994-09-23",
         "year": "1994",
         "rating": 8.7,
-        "votes": 31961,
+        "votes": 31968,
         "popularity": 49.541,
         "genreIds": [
           18,
@@ -1126,7 +1127,7 @@
         "date": "1972-03-14",
         "year": "1972",
         "rating": 8.7,
-        "votes": 24077,
+        "votes": 24082,
         "popularity": 51.0363,
         "genreIds": [
           18,
@@ -1145,7 +1146,7 @@
         "date": "2026-03-15",
         "year": "2026",
         "rating": 8.6,
-        "votes": 9072,
+        "votes": 9078,
         "popularity": 62.6916,
         "genreIds": [
           878,
@@ -1164,7 +1165,7 @@
         "date": "1957-04-10",
         "year": "1957",
         "rating": 8.6,
-        "votes": 10648,
+        "votes": 10651,
         "popularity": 22.578,
         "genreIds": [
           18
@@ -1182,7 +1183,7 @@
         "date": "1974-12-20",
         "year": "1974",
         "rating": 8.6,
-        "votes": 14678,
+        "votes": 14681,
         "popularity": 27.3727,
         "genreIds": [
           18,
@@ -1201,7 +1202,7 @@
         "date": "1993-12-15",
         "year": "1993",
         "rating": 8.6,
-        "votes": 18250,
+        "votes": 18251,
         "popularity": 24.0848,
         "genreIds": [
           18,
@@ -1240,7 +1241,7 @@
         "date": "2026-04-22",
         "year": "2026",
         "rating": 8.6,
-        "votes": 4808,
+        "votes": 4809,
         "popularity": 34.0376,
         "genreIds": [
           10402,
@@ -1259,7 +1260,7 @@
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
-        "votes": 1334,
+        "votes": 1336,
         "popularity": 33.1039,
         "genreIds": [
           16,
@@ -1280,7 +1281,7 @@
         "date": "2008-07-16",
         "year": "2008",
         "rating": 8.5,
-        "votes": 37507,
+        "votes": 37513,
         "popularity": 48.2694,
         "genreIds": [
           28,
@@ -1300,7 +1301,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19311,
+        "votes": 19317,
         "popularity": 43.9228,
         "genreIds": [
           16,
@@ -1341,7 +1342,7 @@
         "date": "2003-12-17",
         "year": "2003",
         "rating": 8.5,
-        "votes": 27931,
+        "votes": 27936,
         "popularity": 34.9826,
         "genreIds": [
           12,
@@ -1361,7 +1362,7 @@
         "date": "1999-12-10",
         "year": "1999",
         "rating": 8.5,
-        "votes": 20214,
+        "votes": 20217,
         "popularity": 29.5105,
         "genreIds": [
           14,
@@ -1383,7 +1384,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 7.7,
-        "votes": 450,
+        "votes": 464,
         "popularity": 320.5598,
         "genreIds": [
           878,
@@ -1403,7 +1404,7 @@
         "date": "2026-09-23",
         "year": "2026",
         "rating": 7.9,
-        "votes": 1308,
+        "votes": 1317,
         "popularity": 233.0371,
         "genreIds": [
           12,
@@ -1422,7 +1423,7 @@
         "date": "2026-10-07",
         "year": "2026",
         "rating": 6.6,
-        "votes": 664,
+        "votes": 678,
         "popularity": 162.2538,
         "genreIds": [
           27
@@ -1460,7 +1461,7 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.5,
-        "votes": 284,
+        "votes": 291,
         "popularity": 124.4499,
         "genreIds": [
           99
@@ -1477,8 +1478,8 @@
         "backdrop": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
         "date": "2026-11-20",
         "year": "2026",
-        "rating": 7.1,
-        "votes": 135,
+        "rating": 7.2,
+        "votes": 140,
         "popularity": 116.2051,
         "genreIds": [
           16,
@@ -1500,7 +1501,7 @@
         "date": "2026-10-28",
         "year": "2026",
         "rating": 7.1,
-        "votes": 51,
+        "votes": 54,
         "popularity": 110.552,
         "genreIds": [
           27,
@@ -1519,7 +1520,7 @@
         "date": "2026-11-18",
         "year": "2026",
         "rating": 6.8,
-        "votes": 168,
+        "votes": 172,
         "popularity": 108.4571,
         "genreIds": [
           10749,
@@ -1534,11 +1535,11 @@
         "originalTitle": "The Mosquito Bowl",
         "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
         "poster": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-        "backdrop": "/rtrWdS4UrhqnH9wNEWOgrMBsmSa.jpg",
+        "backdrop": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
         "date": "2026-10-29",
         "year": "2026",
         "rating": 7.5,
-        "votes": 103,
+        "votes": 112,
         "popularity": 106.7728,
         "genreIds": [
           10752,
@@ -1597,8 +1598,8 @@
         "backdrop": "/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
         "date": "2026-11-25",
         "year": "2026",
-        "rating": 6.5,
-        "votes": 53,
+        "rating": 6.4,
+        "votes": 60,
         "popularity": 94.2378,
         "genreIds": [
           16,
@@ -1637,8 +1638,8 @@
         "backdrop": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
         "date": "2026-11-24",
         "year": "2026",
-        "rating": 7.7,
-        "votes": 80,
+        "rating": 7.8,
+        "votes": 86,
         "popularity": 87.519,
         "genreIds": [
           18
@@ -1656,7 +1657,7 @@
         "date": "2026-10-21",
         "year": "2026",
         "rating": 7.5,
-        "votes": 93,
+        "votes": 95,
         "popularity": 85.2088,
         "genreIds": [
           10749,
@@ -1676,7 +1677,7 @@
         "date": "2026-11-27",
         "year": "2026",
         "rating": 6.7,
-        "votes": 46,
+        "votes": 55,
         "popularity": 84.5643,
         "genreIds": [
           18
@@ -1733,7 +1734,7 @@
         "date": "2026-10-31",
         "year": "2026",
         "rating": 6.7,
-        "votes": 154,
+        "votes": 155,
         "popularity": 78.0149,
         "genreIds": [
           18,
@@ -1775,7 +1776,7 @@
         "date": "2026-07-29",
         "year": "2026",
         "rating": 8.5,
-        "votes": 7194,
+        "votes": 7202,
         "popularity": 282.8557,
         "genreIds": [
           878,
@@ -1815,7 +1816,7 @@
         "date": "2026-10-16",
         "year": "2026",
         "rating": 8.5,
-        "votes": 280,
+        "votes": 286,
         "popularity": 124.4499,
         "genreIds": [
           99
@@ -1853,12 +1854,32 @@
         "date": "2026-11-25",
         "year": "2026",
         "rating": 6.4,
-        "votes": 50,
+        "votes": 54,
         "popularity": 94.2378,
         "genreIds": [
           16,
           14,
           10751
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1195803,
+        "type": "movie",
+        "title": "Wicker",
+        "originalTitle": "Wicker",
+        "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+        "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
+        "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+        "date": "2026-10-21",
+        "year": "2026",
+        "rating": 7.5,
+        "votes": 94,
+        "popularity": 85.2088,
+        "genreIds": [
+          10749,
+          14,
+          35
         ],
         "lang": "en"
       },
@@ -1882,26 +1903,6 @@
         "lang": "en"
       },
       {
-        "id": 1195803,
-        "type": "movie",
-        "title": "Wicker",
-        "originalTitle": "Wicker",
-        "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
-        "poster": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-        "backdrop": "/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-        "date": "2026-10-21",
-        "year": "2026",
-        "rating": 7.6,
-        "votes": 91,
-        "popularity": 85.2088,
-        "genreIds": [
-          10749,
-          14,
-          35
-        ],
-        "lang": "en"
-      },
-      {
         "id": 1294189,
         "type": "movie",
         "title": "The Mongoose",
@@ -1917,6 +1918,63 @@
         "genreIds": [
           28,
           53
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1400336,
+        "type": "movie",
+        "title": "Focker In-Law",
+        "originalTitle": "Focker In-Law",
+        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+        "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
+        "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
+        "date": "2026-11-21",
+        "year": "2026",
+        "rating": 7.1,
+        "votes": 48,
+        "popularity": 66.5489,
+        "genreIds": [
+          35,
+          10749
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 687163,
+        "type": "movie",
+        "title": "Project Hail Mary",
+        "originalTitle": "Project Hail Mary",
+        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
+        "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+        "backdrop": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+        "date": "2026-03-15",
+        "year": "2026",
+        "rating": 8.6,
+        "votes": 9077,
+        "popularity": 62.6916,
+        "genreIds": [
+          878,
+          12
+        ],
+        "lang": "en"
+      },
+      {
+        "id": 1567605,
+        "type": "movie",
+        "title": "Ebenezer",
+        "originalTitle": "Ebenezer",
+        "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
+        "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+        "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
+        "date": "2026-11-11",
+        "year": "2026",
+        "rating": 7.5,
+        "votes": 220,
+        "popularity": 58.3221,
+        "genreIds": [
+          14,
+          35
         ],
         "lang": "en"
       },
@@ -1941,93 +1999,17 @@
         "lang": "en"
       },
       {
-        "id": 1400336,
-        "type": "movie",
-        "title": "Focker In-Law",
-        "originalTitle": "Focker In-Law",
-        "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-        "poster": "/iHJhSfqFpDMOyeMc6h6BOeHxse2.jpg",
-        "backdrop": "/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-        "date": "2026-11-21",
-        "year": "2026",
-        "rating": 7.1,
-        "votes": 44,
-        "popularity": 66.5489,
-        "genreIds": [
-          35,
-          10749
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 687163,
-        "type": "movie",
-        "title": "Project Hail Mary",
-        "originalTitle": "Project Hail Mary",
-        "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
-        "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-        "backdrop": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
-        "date": "2026-03-15",
-        "year": "2026",
-        "rating": 8.6,
-        "votes": 9072,
-        "popularity": 62.6916,
-        "genreIds": [
-          878,
-          12
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1567605,
-        "type": "movie",
-        "title": "Ebenezer",
-        "originalTitle": "Ebenezer",
-        "overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-        "poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-        "backdrop": "/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-        "date": "2026-11-11",
-        "year": "2026",
-        "rating": 7.5,
-        "votes": 213,
-        "popularity": 58.3221,
-        "genreIds": [
-          14,
-          35
-        ],
-        "lang": "en"
-      },
-      {
-        "id": 1422041,
-        "type": "movie",
-        "title": "LA BOLA NEGRA",
-        "originalTitle": "La bola negra",
-        "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-        "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
-        "backdrop": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
-        "date": "2026-09-25",
-        "year": "2026",
-        "rating": 7.9,
-        "votes": 274,
-        "popularity": 48.7498,
-        "genreIds": [
-          18,
-          10752
-        ],
-        "lang": "es"
-      },
-      {
         "id": 693134,
         "type": "movie",
         "title": "Dune: Part Two",
         "originalTitle": "Dune: Part Two",
         "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
         "poster": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-        "backdrop": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
+        "backdrop": "/l6b9YZEokZl1nt7q0pprrur6btG.jpg",
         "date": "2024-02-27",
         "year": "2024",
         "rating": 8.1,
-        "votes": 9080,
+        "votes": 9089,
         "popularity": 54.4028,
         "genreIds": [
           878,
@@ -2055,6 +2037,25 @@
         "lang": "en"
       },
       {
+        "id": 1422041,
+        "type": "movie",
+        "title": "LA BOLA NEGRA",
+        "originalTitle": "La bola negra",
+        "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+        "poster": "/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
+        "backdrop": "/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+        "date": "2026-09-25",
+        "year": "2026",
+        "rating": 7.9,
+        "votes": 274,
+        "popularity": 48.7498,
+        "genreIds": [
+          18,
+          10752
+        ],
+        "lang": "es"
+      },
+      {
         "id": 438631,
         "type": "movie",
         "title": "Dune",
@@ -2065,7 +2066,7 @@
         "date": "2021-09-15",
         "year": "2021",
         "rating": 7.8,
-        "votes": 16068,
+        "votes": 16074,
         "popularity": 46.1279,
         "genreIds": [
           878,
@@ -2084,7 +2085,7 @@
         "date": "2026-10-22",
         "year": "2026",
         "rating": 8.5,
-        "votes": 334,
+        "votes": 337,
         "popularity": 42.3195,
         "genreIds": [
           16,
@@ -2099,12 +2100,12 @@
         "title": "I Play Rocky",
         "originalTitle": "I Play Rocky",
         "overview": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky\u2014he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
-        "poster": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+        "poster": "/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
         "backdrop": "/1lnnjBCRLZzKRhQipK5zm61YkPe.jpg",
         "date": "2026-11-06",
         "year": "2026",
         "rating": 8.3,
-        "votes": 96,
+        "votes": 97,
         "popularity": 36.5087,
         "genreIds": [
           18,
@@ -2123,7 +2124,7 @@
         "date": "2026-09-07",
         "year": "2026",
         "rating": 8.1,
-        "votes": 901,
+        "votes": 903,
         "popularity": 32.829,
         "genreIds": [
           28,
@@ -2143,7 +2144,7 @@
         "date": "2026-09-23",
         "year": "2026",
         "rating": 6.7,
-        "votes": 511,
+        "votes": 518,
         "popularity": 32.5568,
         "genreIds": [
           53,
@@ -2183,7 +2184,7 @@
         "date": "2011-12-04",
         "year": "2011",
         "rating": 8.3,
-        "votes": 6754,
+        "votes": 6755,
         "popularity": 1388.9718,
         "genreIds": [
           10765,
@@ -2203,7 +2204,7 @@
         "date": "2002-06-02",
         "year": "2002",
         "rating": 8.6,
-        "votes": 2932,
+        "votes": 2933,
         "popularity": 1377.0694,
         "genreIds": [
           80,
@@ -2222,7 +2223,7 @@
         "date": "2022-01-24",
         "year": "2022",
         "rating": 7.7,
-        "votes": 305,
+        "votes": 306,
         "popularity": 1309.0062,
         "genreIds": [
           18
@@ -2240,7 +2241,7 @@
         "date": "2022-04-01",
         "year": "2022",
         "rating": 8.1,
-        "votes": 1168,
+        "votes": 1169,
         "popularity": 1285.4576,
         "genreIds": [
           80,
@@ -2260,7 +2261,7 @@
         "date": "2018-10-16",
         "year": "2018",
         "rating": 8.5,
-        "votes": 3641,
+        "votes": 3642,
         "popularity": 1228.9637,
         "genreIds": [
           80,
@@ -2318,7 +2319,7 @@
         "date": "2025-03-30",
         "year": "2025",
         "rating": 8.7,
-        "votes": 1330,
+        "votes": 1332,
         "popularity": 1112.1962,
         "genreIds": [
           80,
@@ -2337,7 +2338,7 @@
         "date": "2022-09-01",
         "year": "2022",
         "rating": 7.2,
-        "votes": 4166,
+        "votes": 4168,
         "popularity": 1104.1224,
         "genreIds": [
           10759,
@@ -2356,7 +2357,7 @@
         "date": "2008-09-23",
         "year": "2008",
         "rating": 8.4,
-        "votes": 5056,
+        "votes": 5060,
         "popularity": 1094.7366,
         "genreIds": [
           80,
@@ -2435,7 +2436,7 @@
         "date": "2005-09-19",
         "year": "2005",
         "rating": 8.1,
-        "votes": 6126,
+        "votes": 6127,
         "popularity": 1000.488,
         "genreIds": [
           35
@@ -2453,7 +2454,7 @@
         "date": "2009-09-23",
         "year": "2009",
         "rating": 7.9,
-        "votes": 3658,
+        "votes": 3659,
         "popularity": 994.3935,
         "genreIds": [
           35
@@ -2490,7 +2491,7 @@
         "date": "2009-09-17",
         "year": "2009",
         "rating": 8,
-        "votes": 2263,
+        "votes": 2264,
         "popularity": 953.8722,
         "genreIds": [
           35
@@ -2508,7 +2509,7 @@
         "date": "2017-07-21",
         "year": "2017",
         "rating": 8.2,
-        "votes": 3024,
+        "votes": 3025,
         "popularity": 948.9437,
         "genreIds": [
           80,
@@ -2568,7 +2569,7 @@
         "date": "2026-06-05",
         "year": "2026",
         "rating": 9.3,
-        "votes": 1032,
+        "votes": 1033,
         "popularity": 38.0279,
         "genreIds": [
           10759,
@@ -2607,7 +2608,7 @@
         "date": "2008-01-20",
         "year": "2008",
         "rating": 9,
-        "votes": 19205,
+        "votes": 19211,
         "popularity": 147.9562,
         "genreIds": [
           18,
@@ -2647,7 +2648,7 @@
         "date": "2026-04-10",
         "year": "2026",
         "rating": 8.9,
-        "votes": 245,
+        "votes": 246,
         "popularity": 17.2399,
         "genreIds": [
           35,
@@ -2676,27 +2677,6 @@
         "lang": "en"
       },
       {
-        "id": 284833,
-        "type": "tv",
-        "title": "Avatar: Seven Havens",
-        "originalTitle": "Avatar: Seven Havens",
-        "overview": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
-        "poster": "/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
-        "backdrop": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
-        "date": "2026-10-09",
-        "year": "2026",
-        "rating": 8.8,
-        "votes": 214,
-        "popularity": 25.9245,
-        "genreIds": [
-          16,
-          10759,
-          10765,
-          10751
-        ],
-        "lang": "en"
-      },
-      {
         "id": 214999,
         "type": "tv",
         "title": "The Good Bad Mother",
@@ -2707,7 +2687,7 @@
         "date": "2023-04-26",
         "year": "2023",
         "rating": 8.9,
-        "votes": 205,
+        "votes": 206,
         "popularity": 10.3633,
         "genreIds": [
           18,
@@ -2734,6 +2714,27 @@
         "lang": "en"
       },
       {
+        "id": 284833,
+        "type": "tv",
+        "title": "Avatar: Seven Havens",
+        "originalTitle": "Avatar: Seven Havens",
+        "overview": "In a world shattered by a devastating cataclysm, a young Earthbender discovers she's the new Avatar after Korra. But in this dangerous era, that title marks her as humanity's destroyer, not its savior. Hunted by both human and spirit enemies, she and her long-lost twin must uncover their mysterious origins and save the Seven Havens before civilization's last strongholds collapse.",
+        "poster": "/u62d0BPqsdv2TUDifcMmoePbHPL.jpg",
+        "backdrop": "/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+        "date": "2026-10-09",
+        "year": "2026",
+        "rating": 8.8,
+        "votes": 214,
+        "popularity": 25.9245,
+        "genreIds": [
+          16,
+          10759,
+          10765,
+          10751
+        ],
+        "lang": "en"
+      },
+      {
         "id": 209867,
         "type": "tv",
         "title": "Frieren: Beyond Journey's End",
@@ -2744,7 +2745,7 @@
         "date": "2023-09-29",
         "year": "2023",
         "rating": 8.8,
-        "votes": 1042,
+        "votes": 1043,
         "popularity": 76.9226,
         "genreIds": [
           16,
@@ -2784,12 +2785,31 @@
         "date": "2025-03-07",
         "year": "2025",
         "rating": 8.8,
-        "votes": 634,
+        "votes": 635,
         "popularity": 27.7701,
         "genreIds": [
           18
         ],
         "lang": "ko"
+      },
+      {
+        "id": 259666,
+        "type": "tv",
+        "title": "No One Will Miss Us",
+        "originalTitle": "Nadie nos va a extra\u00f1ar",
+        "overview": "It's the '90s, and five losers run an illegal business at their high school. They sell homework and assignments to their classmates. The advantage is that no one ever suspects the nerds. Their business brings them money and popularity. But hormones and an unexpected death threaten to ruin everything. If the business collapses, their futures and their friendships are at risk.",
+        "poster": "/jMWihiG2mY8RLJNEe1fehtQn3o6.jpg",
+        "backdrop": "/398I0eYBCuLdsvqYNmFRHbZeUoE.jpg",
+        "date": "2024-08-09",
+        "year": "2024",
+        "rating": 8.8,
+        "votes": 402,
+        "popularity": 7.7798,
+        "genreIds": [
+          18,
+          35
+        ],
+        "lang": "es"
       },
       {
         "id": 245026,
@@ -2812,25 +2832,6 @@
         "lang": "en"
       },
       {
-        "id": 259666,
-        "type": "tv",
-        "title": "No One Will Miss Us",
-        "originalTitle": "Nadie nos va a extra\u00f1ar",
-        "overview": "It's the '90s, and five losers run an illegal business at their high school. They sell homework and assignments to their classmates. The advantage is that no one ever suspects the nerds. Their business brings them money and popularity. But hormones and an unexpected death threaten to ruin everything. If the business collapses, their futures and their friendships are at risk.",
-        "poster": "/jMWihiG2mY8RLJNEe1fehtQn3o6.jpg",
-        "backdrop": "/398I0eYBCuLdsvqYNmFRHbZeUoE.jpg",
-        "date": "2024-08-09",
-        "year": "2024",
-        "rating": 8.8,
-        "votes": 402,
-        "popularity": 7.7798,
-        "genreIds": [
-          18,
-          35
-        ],
-        "lang": "es"
-      },
-      {
         "id": 246,
         "type": "tv",
         "title": "Avatar: The Last Airbender",
@@ -2841,7 +2842,7 @@
         "date": "2005-02-21",
         "year": "2005",
         "rating": 8.8,
-        "votes": 5258,
+        "votes": 5259,
         "popularity": 34.2639,
         "genreIds": [
           16,
@@ -2877,11 +2878,11 @@
         "originalTitle": "\u30ef\u30f3\u30d4\u30fc\u30b9",
         "overview": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates.\n\nMonkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way.\n\nLuffy will do anything to get the One Piece and become King of the Pirates!",
         "poster": "/dB4EDhre2dsC2kxYDavyKWqLQwi.jpg",
-        "backdrop": "/2rmK7mnchw9Xr3XdiTFSxTTLXqv.jpg",
+        "backdrop": "/v38qp4bySLTXYu3MF8r5GD51FN3.jpg",
         "date": "1999-10-20",
         "year": "1999",
         "rating": 8.8,
-        "votes": 5673,
+        "votes": 5674,
         "popularity": 211.7889,
         "genreIds": [
           10759,
@@ -2901,7 +2902,7 @@
         "date": "2021-11-06",
         "year": "2021",
         "rating": 8.7,
-        "votes": 6350,
+        "votes": 6351,
         "popularity": 53.9271,
         "genreIds": [
           16,
@@ -2921,7 +2922,7 @@
         "date": "2019-05-06",
         "year": "2019",
         "rating": 8.7,
-        "votes": 8600,
+        "votes": 8606,
         "popularity": 31.6193,
         "genreIds": [
           18
@@ -3734,7 +3735,7 @@
         "date": "2001-07-20",
         "year": "2001",
         "rating": 8.5,
-        "votes": 19315,
+        "votes": 19318,
         "popularity": 43.9228,
         "genreIds": [
           16,
@@ -3755,7 +3756,7 @@
         "date": "2025-07-18",
         "year": "2025",
         "rating": 8.8,
-        "votes": 2409,
+        "votes": 2412,
         "popularity": 34.4699,
         "genreIds": [
           16,
@@ -3775,7 +3776,7 @@
         "date": "2025-09-19",
         "year": "2025",
         "rating": 8.6,
-        "votes": 1335,
+        "votes": 1340,
         "popularity": 33.1039,
         "genreIds": [
           16,
@@ -3796,7 +3797,7 @@
         "date": "2004-09-09",
         "year": "2004",
         "rating": 8.4,
-        "votes": 11722,
+        "votes": 11724,
         "popularity": 31.9206,
         "genreIds": [
           14,
@@ -3857,7 +3858,7 @@
         "date": "1997-07-12",
         "year": "1997",
         "rating": 8.3,
-        "votes": 9503,
+        "votes": 9505,
         "popularity": 23.5624,
         "genreIds": [
           12,
@@ -3877,52 +3878,12 @@
         "date": "1988-04-16",
         "year": "1988",
         "rating": 8.1,
-        "votes": 9298,
+        "votes": 9299,
         "popularity": 21.7974,
         "genreIds": [
           14,
           16,
           10751
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 149871,
-        "type": "movie",
-        "title": "The Tale of The Princess Kaguya",
-        "originalTitle": "\u304b\u3050\u3084\u59eb\u306e\u7269\u8a9e",
-        "overview": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
-        "poster": "/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
-        "backdrop": "/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
-        "date": "2013-11-23",
-        "year": "2013",
-        "rating": 8.1,
-        "votes": 2091,
-        "popularity": 15.9963,
-        "genreIds": [
-          16,
-          18,
-          14
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 508883,
-        "type": "movie",
-        "title": "The Boy and the Heron",
-        "originalTitle": "\u541b\u305f\u3061\u306f\u3069\u3046\u751f\u304d\u308b\u304b",
-        "overview": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother.  As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
-        "poster": "/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
-        "backdrop": "/75nSb1fbWooipwcSU5bUttiOriI.jpg",
-        "date": "2023-07-14",
-        "year": "2023",
-        "rating": 7.4,
-        "votes": 2926,
-        "popularity": 16.9233,
-        "genreIds": [
-          16,
-          14,
-          18
         ],
         "lang": "ja"
       },
@@ -3948,22 +3909,62 @@
         "lang": "ja"
       },
       {
-        "id": 378064,
+        "id": 508883,
         "type": "movie",
-        "title": "A Silent Voice: The Movie",
-        "originalTitle": "\u6620\u753b \u8072\u306e\u5f62",
-        "overview": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?",
-        "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
-        "backdrop": "/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
-        "date": "2016-09-17",
-        "year": "2016",
-        "rating": 8.4,
-        "votes": 4796,
-        "popularity": 15.5914,
+        "title": "The Boy and the Heron",
+        "originalTitle": "\u541b\u305f\u3061\u306f\u3069\u3046\u751f\u304d\u308b\u304b",
+        "overview": "While the Second World War rages, the teenage Mahito, haunted by his mother's tragic death, is relocated from Tokyo to the serene rural home of his new stepmother Natsuko, a woman who bears a striking resemblance to the boy's mother.  As he tries to adjust, this strange new world grows even stranger following the appearance of a persistent gray heron, who perplexes and bedevils Mahito, dubbing him the \"long-awaited one.\"",
+        "poster": "/4GKye5dR4uJyYbcyTveSue1gATD.jpg",
+        "backdrop": "/75nSb1fbWooipwcSU5bUttiOriI.jpg",
+        "date": "2023-07-14",
+        "year": "2023",
+        "rating": 7.4,
+        "votes": 2928,
+        "popularity": 16.9233,
+        "genreIds": [
+          16,
+          14,
+          18
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 16859,
+        "type": "movie",
+        "title": "Kiki's Delivery Service",
+        "originalTitle": "\u9b54\u5973\u306e\u5b85\u6025\u4fbf",
+        "overview": "A young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service.",
+        "poster": "/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
+        "backdrop": "/ooGaNXI2OYszAajCFdIXLr73E1S.jpg",
+        "date": "1989-07-29",
+        "year": "1989",
+        "rating": 7.8,
+        "votes": 4858,
+        "popularity": 16.2443,
+        "genreIds": [
+          16,
+          10751,
+          14
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 149871,
+        "type": "movie",
+        "title": "The Tale of The Princess Kaguya",
+        "originalTitle": "\u304b\u3050\u3084\u59eb\u306e\u7269\u8a9e",
+        "overview": "Found inside a shining stalk of bamboo by an old bamboo cutter and his wife, a tiny girl grows rapidly into an exquisite young lady. The mysterious young princess enthrals all who encounter her. But, ultimately, she must confront her fate.",
+        "poster": "/cQidJuA546OSSXKWXoiCeINDxuj.jpg",
+        "backdrop": "/lMaWlYThCSnsmW3usxWTpSuyZp1.jpg",
+        "date": "2013-11-23",
+        "year": "2013",
+        "rating": 8.1,
+        "votes": 2091,
+        "popularity": 15.9963,
         "genreIds": [
           16,
           18,
-          10749
+          14
         ],
         "lang": "ja"
       },
@@ -3988,22 +3989,22 @@
         "lang": "ja"
       },
       {
-        "id": 16859,
+        "id": 378064,
         "type": "movie",
-        "title": "Kiki's Delivery Service",
-        "originalTitle": "\u9b54\u5973\u306e\u5b85\u6025\u4fbf",
-        "overview": "A young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service.",
-        "poster": "/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg",
-        "backdrop": "/ooGaNXI2OYszAajCFdIXLr73E1S.jpg",
-        "date": "1989-07-29",
-        "year": "1989",
-        "rating": 7.8,
-        "votes": 4857,
-        "popularity": 16.2443,
+        "title": "A Silent Voice: The Movie",
+        "originalTitle": "\u6620\u753b \u8072\u306e\u5f62",
+        "overview": "Shouya Ishida starts bullying the new girl in class, Shouko Nishimiya, because she is deaf. But as the teasing continues, the rest of the class starts to turn on Shouya for his lack of compassion. When they leave elementary school, Shouko and Shouya do not speak to each other again... until an older, wiser Shouya, tormented by his past behaviour, decides he must see Shouko once more. He wants to atone for his sins, but is it already too late...?",
+        "poster": "/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg",
+        "backdrop": "/5lAMQMWpXMsirvtLLvW7cJgEPkU.jpg",
+        "date": "2016-09-17",
+        "year": "2016",
+        "rating": 8.4,
+        "votes": 4798,
+        "popularity": 15.5914,
         "genreIds": [
           16,
-          10751,
-          14
+          18,
+          10749
         ],
         "lang": "ja"
       },
@@ -4060,12 +4061,32 @@
         "date": "1988-07-16",
         "year": "1988",
         "rating": 7.9,
-        "votes": 5146,
+        "votes": 5148,
         "popularity": 13.2334,
         "genreIds": [
           16,
           878,
           28
+        ],
+        "lang": "ja"
+      },
+      {
+        "id": 635302,
+        "type": "movie",
+        "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
+        "originalTitle": "\u5287\u5834\u7248\u300c\u9b3c\u6ec5\u306e\u5203\u300d\u7121\u9650\u5217\u8eca\u7de8",
+        "overview": "Tanjiro Kamado, joined with Inosuke Hashibira, a boy raised by boars who wears a boar's head, and Zenitsu Agatsuma, a scared boy who reveals his true power when he sleeps, boards the Infinity Train on a new mission with the Fire Hashira, Kyojuro Rengoku, to defeat a demon who has been tormenting the people and killing the demon slayers who oppose it!",
+        "poster": "/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg",
+        "backdrop": "/qjGrUmKW78MCFG8PTLDBp67S27p.jpg",
+        "date": "2020-10-16",
+        "year": "2020",
+        "rating": 8.2,
+        "votes": 4764,
+        "popularity": 13.0164,
+        "genreIds": [
+          16,
+          28,
+          14
         ],
         "lang": "ja"
       },
@@ -4091,41 +4112,22 @@
         "lang": "ja"
       },
       {
-        "id": 635302,
+        "id": 1542261,
         "type": "movie",
-        "title": "Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train",
-        "originalTitle": "\u5287\u5834\u7248\u300c\u9b3c\u6ec5\u306e\u5203\u300d\u7121\u9650\u5217\u8eca\u7de8",
-        "overview": "Tanjiro Kamado, joined with Inosuke Hashibira, a boy raised by boars who wears a boar's head, and Zenitsu Agatsuma, a scared boy who reveals his true power when he sleeps, boards the Infinity Train on a new mission with the Fire Hashira, Kyojuro Rengoku, to defeat a demon who has been tormenting the people and killing the demon slayers who oppose it!",
-        "poster": "/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg",
-        "backdrop": "/qjGrUmKW78MCFG8PTLDBp67S27p.jpg",
-        "date": "2020-10-16",
-        "year": "2020",
-        "rating": 8.2,
-        "votes": 4764,
-        "popularity": 13.0164,
+        "title": "Doraemon: New Nobita and the Castle of the Undersea Devil",
+        "originalTitle": "\u6620\u753b\u30c9\u30e9\u3048\u3082\u3093 \u65b0\u30fb\u306e\u3073\u592a\u306e\u6d77\u5e95\u9b3c\u5ca9\u57ce",
+        "overview": "Nobita and friends finds a secret underwater castle packed with mysteries and riches. With Doraemon's high-tech gadgets, they dive into an ocean adventure mixing humor, teamwork, and imagination in a breathtaking aquatic world.",
+        "poster": "/gdllrWFb9ffvGkCDQAflrdnTaAg.jpg",
+        "backdrop": "/pxd9rc03EMMln3tVFdfd427Fpsi.jpg",
+        "date": "2026-02-27",
+        "year": "2026",
+        "rating": 6.8,
+        "votes": 16,
+        "popularity": 12.8236,
         "genreIds": [
           16,
-          28,
-          14
-        ],
-        "lang": "ja"
-      },
-      {
-        "id": 51739,
-        "type": "movie",
-        "title": "Arrietty",
-        "originalTitle": "\u501f\u308a\u3050\u3089\u3057\u306e\u30a2\u30ea\u30a8\u30c3\u30c6\u30a3",
-        "overview": "14-year-old Arrietty and the rest of the Clock family live in peaceful anonymity as they make their own home from items \"borrowed\" from the house's human inhabitants. However, life changes for the Clocks when a human boy discovers Arrietty.",
-        "poster": "/3lSRaSjDp2nkXMQkzzjpRi3035O.jpg",
-        "backdrop": "/7Z7WVzJsSReG8B0CaPk0bvWD7tK.jpg",
-        "date": "2010-07-16",
-        "year": "2010",
-        "rating": 7.7,
-        "votes": 3358,
-        "popularity": 11.9561,
-        "genreIds": [
+          12,
           14,
-          16,
           10751
         ],
         "lang": "ja"
