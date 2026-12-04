@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "4/12/2026, 1:12:53 am",
-  "total_matches": 9,
-  "live_matches": 0,
+  "updatedAt": "4/12/2026, 3:23:04 pm",
+  "total_matches": 11,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "1090557879_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796427833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ae6781530f2befe43d8fed045ee480db881b967fe8fda5cf91f8eaaf8da96d1c",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796427833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ae6781530f2befe43d8fed045ee480db881b967fe8fda5cf91f8eaaf8da96d1c",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/master.m3u8?hdnea=exp=1796427833~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=ae6781530f2befe43d8fed045ee480db881b967fe8fda5cf91f8eaaf8da96d1c"
+    },
     {
       "match_id": "1090557870",
       "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27",
@@ -14,6 +27,19 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030444/1796118128291114_matchday_6_landscape_thumbnail.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090557868",
+      "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
@@ -53,19 +79,6 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "HINDI",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796194735352802_ISL_Odissa-FC-vs-Bengaluru-FC_Promo_today_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
-      "match_id": "1090557868",
-      "event_name": "Upcoming - Arsenal FC vs Real Madrid - UEFA Champions League 2026-27",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
@@ -118,6 +131,19 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030376/1796043975743476_ufc335_landscape.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090558174",
+      "event_name": "Upcoming - DP World Asia Cup 2027",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Cricket",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030577/1796315713018837_AsiaCup27_promo_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
