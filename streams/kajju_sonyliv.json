@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "5/12/2026, 2:23:49 am",
-  "total_matches": 10,
-  "live_matches": 0,
+  "updatedAt": "5/12/2026, 3:25:14 pm",
+  "total_matches": 12,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "1090557919_ENG",
+      "event_name": "DP World Tour",
+      "match_name": "Nedbank Golf Challenge - Day 3 - 5 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Golf",
+      "digital_broadcast": "LIV",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611720506595_DP-World_27_Nedbank-Golf-Challenge_Day3_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796514231~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=81f4fc318761aa2bac47c0b735399a8e2439c4f3dbd602b80bb003f30970fc93",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796514231~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=81f4fc318761aa2bac47c0b735399a8e2439c4f3dbd602b80bb003f30970fc93",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120305/Golf_Ned0512/ENG/master.m3u8?hdnea=exp=1796514231~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=81f4fc318761aa2bac47c0b735399a8e2439c4f3dbd602b80bb003f30970fc93"
+    },
     {
       "match_id": "1090557870",
       "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27",
@@ -27,6 +40,19 @@
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030466/1796132849581608_UCL26_MD6_Arsenal_vs_Real-Madrid_promo_DDT_landscape_thumb.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090558161",
+      "event_name": "Upcoming - MG Indian Super League 2026-27",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
@@ -71,19 +97,6 @@
       "video_url": ""
     },
     {
-      "match_id": "1090558161",
-      "event_name": "Upcoming - MG Indian Super League 2026-27",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030496/1796195961157802_ISL_FC-Goa-vs-Mumbai-City-FC_Promo_today_landscape_thumb.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
-    },
-    {
       "match_id": "1090558173",
       "event_name": "Upcoming - DP World Women's U19 Asia Cup 2026",
       "match_name": "",
@@ -118,6 +131,19 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030376/1796043975743476_ufc335_landscape.jpg",
+      "dai_url": "",
+      "pub_url": "",
+      "video_url": ""
+    },
+    {
+      "match_id": "1090558294",
+      "event_name": "Upcoming - UEFA Champions League 2026-27",
+      "match_name": "",
+      "status": "Upcoming",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030655/1796453812952393_champions_leagues_9th_Dec__landscape_thumbnail.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
