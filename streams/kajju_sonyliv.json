@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "5/12/2026, 12:25:56 am",
-  "total_matches": 11,
-  "live_matches": 1,
+  "updatedAt": "5/12/2026, 2:23:49 am",
+  "total_matches": 10,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "1090558134_ENG",
-      "event_name": "Zuffa Boxing",
-      "match_name": "Prelims & Main Card - 4 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Boxing",
-      "digital_broadcast": "Sony Sports Ten 1",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030529/1796281664543456_Zuffa-Boxing_Prelim-Main-Card_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796460230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=45dd5827cd000d970e3322137009421b2f003b7ebabc6c76b5924acf22ee4958",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796460230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=45dd5827cd000d970e3322137009421b2f003b7ebabc6c76b5924acf22ee4958",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/ZuffaBox0412/ENG/master.m3u8?hdnea=exp=1796460230~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=45dd5827cd000d970e3322137009421b2f003b7ebabc6c76b5924acf22ee4958"
-    },
     {
       "match_id": "1090557870",
       "event_name": "Upcoming - Matchday 6 - UEFA Champions League 2026-27",
