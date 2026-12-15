@@ -1,35 +1,22 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "14/12/2026, 3:53:06 pm",
-  "total_matches": 6,
+  "updatedAt": "15/12/2026, 1:23:08 pm",
+  "total_matches": 5,
   "live_matches": 1,
   "matches": [
     {
-      "match_id": "1090559299_ENG",
+      "match_id": "1090559343_ENG",
       "event_name": "DP World Women's U19 Asia Cup 2026",
-      "match_name": "Bangladesh vs Nepal - 14 Dec 2026 [ENG]",
+      "match_name": "India vs Thailand - 15 Dec 2026 [ENG]",
       "status": "Live",
       "category": "Cricket",
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030990/1796992736941902_AWCU19_14Dec_Bangladesh_vs_Nepal_live_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797293537~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9a2af60e7427ddcae0cb9a7aad7d04a48093cf6827eafbed4b7a41ceb78faf89",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797293537~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9a2af60e7427ddcae0cb9a7aad7d04a48093cf6827eafbed4b7a41ceb78faf89",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022322/DAI18ME-ACC/master.m3u8?hdnea=exp=1797293537~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=9a2af60e7427ddcae0cb9a7aad7d04a48093cf6827eafbed4b7a41ceb78faf89"
-    },
-    {
-      "match_id": "1090559407",
-      "event_name": "Upcoming - India vs Thailand - DP World Women's U19 Asia Cup 2026",
-      "match_name": "",
-      "status": "Upcoming",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031061/1797223564431166_AWCU19_India_vs_Thailand_Promo_landscape_thumb_dated.jpg",
-      "dai_url": "",
-      "pub_url": "",
-      "video_url": ""
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797371028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241b0d7276a66208f76101b951788e2b20fb458a8085608b86ebdc4c88aa1491",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797371028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241b0d7276a66208f76101b951788e2b20fb458a8085608b86ebdc4c88aa1491",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2022321/DAI17-ACC/master.m3u8?hdnea=exp=1797371028~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=241b0d7276a66208f76101b951788e2b20fb458a8085608b86ebdc4c88aa1491"
     },
     {
       "match_id": "1090558161",
@@ -39,7 +26,7 @@
       "category": "Football",
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724316462758_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
