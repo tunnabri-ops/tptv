@@ -1,10 +1,36 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "16/12/2026, 6:03:27 am",
-  "total_matches": 4,
-  "live_matches": 0,
+  "updatedAt": "16/12/2026, 8:13:57 pm",
+  "total_matches": 6,
+  "live_matches": 2,
   "matches": [
+    {
+      "match_id": "1090559515_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797480732~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f6039361a5d31c75a694b3edf4c54c7e806444f384b90f8fafce39e49132d62b",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797480732~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f6039361a5d31c75a694b3edf4c54c7e806444f384b90f8fafce39e49132d62b",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120301/footlive1612/ENG/master.m3u8?hdnea=exp=1797480732~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=f6039361a5d31c75a694b3edf4c54c7e806444f384b90f8fafce39e49132d62b"
+    },
+    {
+      "match_id": "1090559515_HIN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475353~acl=/*~id=75869852547980125328238011311397~hmac=4a0f0428ec2b7dbdb66bbfb7353e2d829858cec6eb3c23b32f9838a2c7eb5878",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475353~acl=/*~id=75869852547980125328238011311397~hmac=4a0f0428ec2b7dbdb66bbfb7353e2d829858cec6eb3c23b32f9838a2c7eb5878",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797475353~acl=/*~id=75869852547980125328238011311397~hmac=4a0f0428ec2b7dbdb66bbfb7353e2d829858cec6eb3c23b32f9838a2c7eb5878"
+    },
     {
       "match_id": "1090558161",
       "event_name": "Upcoming - MG Indian Super League 2026-27",
@@ -13,7 +39,7 @@
       "category": "Football",
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724316462758_ISL26_Chennaiyin-FC-vs-Inter-Kashi_promo_DDT_landscape_thumb.jpg",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724488501358_ISL26_Mumbai-City-FC-vs-Mohun-Bagan-Super-Giant_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
