@@ -1,10 +1,49 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "17/12/2026, 12:25:36 pm",
-  "total_matches": 5,
-  "live_matches": 0,
+  "updatedAt": "17/12/2026, 9:00:10 pm",
+  "total_matches": 8,
+  "live_matches": 3,
   "matches": [
+    {
+      "match_id": "1090559618_ENG",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Bengaluru FC vs East Bengal FC - 17 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797570753~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21e80e0780dcd46241143139fb10cf1aa8659eba3054b9189a1ae96c36fdec53",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797570753~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21e80e0780dcd46241143139fb10cf1aa8659eba3054b9189a1ae96c36fdec53",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120299/Footlive1712/ENG/master.m3u8?hdnea=exp=1797570753~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=21e80e0780dcd46241143139fb10cf1aa8659eba3054b9189a1ae96c36fdec53"
+    },
+    {
+      "match_id": "1090559618_HIN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Bengaluru FC vs East Bengal FC - 17 Dec 2026 [HIN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "HINDI",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797564460~acl=/*~id=46835713469119079593836935548583~hmac=228af80d97f647061d4189edcc5dcb4e45fc3de7dca71def4d6e91f27aed9c00",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797564460~acl=/*~id=46835713469119079593836935548583~hmac=228af80d97f647061d4189edcc5dcb4e45fc3de7dca71def4d6e91f27aed9c00",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2094588/Footlive1712/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797564460~acl=/*~id=46835713469119079593836935548583~hmac=228af80d97f647061d4189edcc5dcb4e45fc3de7dca71def4d6e91f27aed9c00"
+    },
+    {
+      "match_id": "1090559618_BEN",
+      "event_name": "MG Indian Super League 2026-27",
+      "match_name": "Bengaluru FC vs East Bengal FC - 17 Dec 2026 [BEN]",
+      "status": "Live",
+      "category": "Football",
+      "digital_broadcast": "Sony Sports Ten 2",
+      "language": "BANGLA",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796309942616168_ISL26_BengaluruFC_vs_EastBengalFC_landscape_thumb.jpg",
+      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797564460~acl=/*~id=46835713469119079593836935548583~hmac=228af80d97f647061d4189edcc5dcb4e45fc3de7dca71def4d6e91f27aed9c00",
+      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797564460~acl=/*~id=46835713469119079593836935548583~hmac=228af80d97f647061d4189edcc5dcb4e45fc3de7dca71def4d6e91f27aed9c00",
+      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive1712/BEN/std_lrh-800300010.m3u8?hdnea=exp=1797564460~acl=/*~id=46835713469119079593836935548583~hmac=228af80d97f647061d4189edcc5dcb4e45fc3de7dca71def4d6e91f27aed9c00"
+    },
     {
       "match_id": "1090559778",
       "event_name": "Upcoming - India vs Bangladesh - DP World Women's U19 Asia Cup 2026",
@@ -26,7 +65,7 @@
       "category": "Football",
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031087/179724492055958_ISL26_Mumbai-City-FC-vs-Mohun-Bagan-Super-Giant_promo_Today_landscape_thumb.jpg",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031164/1797411233952670_ISL26_Sporting-Club-Delhi-vs-Churchill-Brothers-FC_promo_DDT_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
