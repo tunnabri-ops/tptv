@@ -1,49 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "20/12/2026, 8:59:41 pm",
-  "total_matches": 6,
-  "live_matches": 3,
+  "updatedAt": "20/12/2026, 9:51:10 pm",
+  "total_matches": 3,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "1090559960_ENG",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797828243~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8491c79778026c963c63d3858976353228efcd292eafdff498588c4ec18bc386",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797828243~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8491c79778026c963c63d3858976353228efcd292eafdff498588c4ec18bc386",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120306/Footlive2012/ENG/master.m3u8?hdnea=exp=1797828243~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=8491c79778026c963c63d3858976353228efcd292eafdff498588c4ec18bc386"
-    },
-    {
-      "match_id": "1090559960_HIN",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [HIN]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "HINDI",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797823727~acl=/*~id=56970282602066896999470669084218~hmac=a612bce0b44d91f7fd0efedd2c89f85c08a07dd8e74147236907df2553490e23",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797823727~acl=/*~id=56970282602066896999470669084218~hmac=a612bce0b44d91f7fd0efedd2c89f85c08a07dd8e74147236907df2553490e23",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797823727~acl=/*~id=56970282602066896999470669084218~hmac=a612bce0b44d91f7fd0efedd2c89f85c08a07dd8e74147236907df2553490e23"
-    },
-    {
-      "match_id": "1090559960_MAL",
-      "event_name": "MG Indian Super League 2026-27",
-      "match_name": "Odisha FC vs Kerala Blasters FC - 20 Dec 2026 [MAL]",
-      "status": "Live",
-      "category": "Football",
-      "digital_broadcast": "Sony Sports Ten 2",
-      "language": "MALAYALAM",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310599912168_ISL26_OdishaFC_vs_Kerala_BlastersFC_landscape_thumb.jpg",
-      "dai_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797823727~acl=/*~id=56970282602066896999470669084218~hmac=a612bce0b44d91f7fd0efedd2c89f85c08a07dd8e74147236907df2553490e23",
-      "pub_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797823727~acl=/*~id=56970282602066896999470669084218~hmac=a612bce0b44d91f7fd0efedd2c89f85c08a07dd8e74147236907df2553490e23",
-      "video_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive2012/MAL/std_lrh-800300010.m3u8?hdnea=exp=1797823727~acl=/*~id=56970282602066896999470669084218~hmac=a612bce0b44d91f7fd0efedd2c89f85c08a07dd8e74147236907df2553490e23"
-    },
     {
       "match_id": "1090558161",
       "event_name": "Upcoming - MG Indian Super League 2026-27",
