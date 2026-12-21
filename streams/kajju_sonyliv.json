@@ -1,7 +1,7 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "21/12/2026, 3:55:21 am",
+  "updatedAt": "21/12/2026, 6:54:24 am",
   "total_matches": 4,
   "live_matches": 1,
   "matches": [
@@ -14,9 +14,9 @@
       "digital_broadcast": "Sony Sports Ten 5",
       "language": "ENGLISH",
       "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797855202~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5856e1b59967d0279479f6de5226357a5666eca653894e04a0420929cc41f4a2",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797855202~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5856e1b59967d0279479f6de5226357a5666eca653894e04a0420929cc41f4a2",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797855202~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=5856e1b59967d0279479f6de5226357a5666eca653894e04a0420929cc41f4a2"
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797866033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=01af95923fd4951d7b7e247b69e80e5e8aaec343b367089dfc987937e71c3022",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797866033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=01af95923fd4951d7b7e247b69e80e5e8aaec343b367089dfc987937e71c3022",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797866033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=01af95923fd4951d7b7e247b69e80e5e8aaec343b367089dfc987937e71c3022"
     },
     {
       "match_id": "1090558161",
