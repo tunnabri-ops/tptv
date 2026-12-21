@@ -1,23 +1,10 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "21/12/2026, 6:54:24 am",
-  "total_matches": 4,
-  "live_matches": 1,
+  "updatedAt": "21/12/2026, 12:47:26 pm",
+  "total_matches": 3,
+  "live_matches": 0,
   "matches": [
-    {
-      "match_id": "1090560170_ENG",
-      "event_name": "Bangladesh Women's Tour of New Zealand 2026",
-      "match_name": "2nd ODI - 21 Dec 2026 [ENG]",
-      "status": "Live",
-      "category": "Cricket",
-      "digital_broadcast": "Sony Sports Ten 5",
-      "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495350815945_NZ-W_vs_BAN-W_2nd-ODI_live_landscape_thumb.jpg",
-      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797866033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=01af95923fd4951d7b7e247b69e80e5e8aaec343b367089dfc987937e71c3022",
-      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797866033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=01af95923fd4951d7b7e247b69e80e5e8aaec343b367089dfc987937e71c3022",
-      "video_url": "https://sonydaime.akamaized.net/hls/live/2120300/Criclive2012/ENG/master.m3u8?hdnea=exp=1797866033~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=01af95923fd4951d7b7e247b69e80e5e8aaec343b367089dfc987937e71c3022"
-    },
     {
       "match_id": "1090558161",
       "event_name": "Upcoming - MG Indian Super League 2026-27",
@@ -26,7 +13,7 @@
       "category": "Football",
       "digital_broadcast": "Sony Sports Ten 2",
       "language": "ENGLISH",
-      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026531/1792220168107930_Indian_Super_League_Football_Landscape_Thumb_Dated.jpg",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031329/1797836245598320_ISL26_Mumbai-City-FC-vs-Inter-Kashi_promo_Tonight_landscape_thumb.jpg",
       "dai_url": "",
       "pub_url": "",
       "video_url": ""
