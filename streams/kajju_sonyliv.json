@@ -1,10 +1,23 @@
 {
   "name": "SonyLiv Live Matches",
   "repo": "SonyLiv-Events-Json",
-  "updatedAt": "22/12/2026, 10:23:49 pm",
-  "total_matches": 5,
-  "live_matches": 0,
+  "updatedAt": "23/12/2026, 4:24:39 am",
+  "total_matches": 6,
+  "live_matches": 1,
   "matches": [
+    {
+      "match_id": "1090560452_ENG",
+      "event_name": "Bangladesh Women's Tour of New Zealand 2026",
+      "match_name": "3rd ODI - 23 Dec 2026 [ENG]",
+      "status": "Live",
+      "category": "Cricket",
+      "digital_broadcast": "Sony Sports Ten 5",
+      "language": "ENGLISH",
+      "poster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031218/1797495556818945_NZ-W_vs_BAN-W_3rd-ODI_live_landscape_thumb.jpg",
+      "dai_url": "https://sonydaime.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798029834~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7c48861b47c29f78d99a34994c9a64a4c1b59967c3d578405a745471b43bc299",
+      "pub_url": "https://sonydaime.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798029834~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7c48861b47c29f78d99a34994c9a64a4c1b59967c3d578405a745471b43bc299",
+      "video_url": "https://sonydaime.akamaized.net/hls/live/2120307/criclive2212/ENG/master.m3u8?hdnea=exp=1798029834~acl=*~id=15567844900197867dbaea76dba5fd9c95a32b2cae~hmac=7c48861b47c29f78d99a34994c9a64a4c1b59967c3d578405a745471b43bc299"
+    },
     {
       "match_id": "1090560491",
       "event_name": "Upcoming - Vaibhav Sooryavanshi - DP World Asia Cup Rising Stars Men's 2026",
